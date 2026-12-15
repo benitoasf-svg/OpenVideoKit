@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "title": "A Small Creative Process",
+  "profile": { "width": 1080, "height": 1920, "fps": 30 },
+  "scenes": [
+    { "media": "assets/frame-01.svg", "duration": 2.5, "caption": "Start with a simple idea." },
+    { "media": "assets/frame-02.svg", "duration": 2.5, "caption": "Give it room to take shape." },
+    { "media": "assets/frame-03.svg", "duration": 2.5, "caption": "Make something worth sharing." }
+  ]
+}
